@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_general_customers",
+  "info": {
+    "displayName": "customer",
+    "icon": "crown"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "linkText": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "blank": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

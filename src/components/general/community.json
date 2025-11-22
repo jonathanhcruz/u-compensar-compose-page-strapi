@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_general_communities",
+  "info": {
+    "displayName": "community",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "card": {
+      "type": "component",
+      "component": "sub-components.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
